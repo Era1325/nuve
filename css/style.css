@@ -97,3 +97,146 @@ h2 {
     padding-bottom: 3px;
     border-bottom: 1px solid #2B211B;
 }
+
+
+
+
+.announcement {
+    padding: 10px 4%;
+    background-color: #2B211B;
+    color: #EDE3D6;
+    font-size: 12px;
+    text-align: center;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 22px 4%;
+    border-bottom: 1px solid #E2D6C7;
+}
+
+nav {
+    flex: 1;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+}
+
+nav li {
+    margin-right: 30px;
+}
+
+nav a,
+.header-links a {
+    font-size: 12px;
+    padding-bottom: 3px;
+}
+
+nav a.active,
+.header-links a.active {
+    border-bottom: 1px solid #2B211B;
+}
+
+.logo {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 46px;
+    font-weight: 400;
+    line-height: 1;
+}
+
+.header-links {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    flex: 1;
+}
+
+.header-links a {
+    margin-left: 26px;
+}
+
+.btn-menu {
+    display: none;
+    padding: 8px 0;
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid #2B211B;
+    font-size: 12px;
+    color: #2B211B;
+}
+
+
+
+#slider {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: #E8DDD0;
+}
+
+.slider-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    flex: 0 0 34%;
+    padding: 60px 4%;
+}
+
+.slider-text h2 {
+    font-size: 72px;
+    line-height: 1;
+    margin-bottom: 22px;
+}
+
+.slider-text p {
+    margin-bottom: 30px;
+    color: #4A3628;
+}
+
+.slider-image {
+    flex: 1;
+}
+
+.slider-controls {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.arrow {
+    width: 46px;
+    height: 46px;
+    background-color: transparent;
+    border: 1px solid #2B211B;
+    font-size: 18px;
+    color: #2B211B;
+}
+
+#dots {
+    display: flex;
+    flex-direction: row;
+    margin: 0 16px;
+}
+
+.dot,
+.dot-active {
+    width: 9px;
+    height: 9px;
+    margin: 0 4px;
+    background-color: transparent;
+    border: 1px solid #2B211B;
+    border-radius: 50%;
+}
+
+.dot-active {
+    background-color: #2B211B;
+}
