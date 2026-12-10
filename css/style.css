@@ -1158,3 +1158,68 @@ footer li {
     font-size: 12px;
     color: #6B4F3A;
 }
+
+@media screen and (max-width: 992px) {
+    nav li {
+        margin-right: 18px;
+    }
+
+    .header-links a {
+        margin-left: 16px;
+    }
+
+    .logo {
+        font-size: 38px;
+    }
+
+    #slider {
+        flex-direction: column-reverse;
+    }
+
+    .slider-text h2 {
+        font-size: 54px;
+    }
+
+    .product {
+        flex: 0 0 48%;
+        margin-right: 4%;
+    }
+
+    .product:nth-child(4n) {
+        margin-right: 4%;
+    }
+
+    .product:nth-child(2n) {
+        margin-right: 0;
+    }
+
+    .collection-content {
+        flex-direction: column;
+    }
+
+    aside {
+        flex: 0 0 auto;
+        margin: 0 0 30px 0;
+    }
+
+    .product-page {
+        flex-direction: column;
+    }
+
+    .gallery {
+        margin: 0 0 40px 0;
+    }
+
+    .editorial {
+        flex-direction: column;
+    }
+
+    .editorial img {
+        width: 100%;
+    }
+
+    .services div {
+        flex: 0 0 48%;
+        margin-bottom: 24px;
+    }
+}
