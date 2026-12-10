@@ -387,3 +387,120 @@ nav a.active,
     font-size: 11px;
     color: #8A6E55;
 }
+
+.page-head {
+    padding: 34px 4% 10px 4%;
+}
+
+.breadcrumb {
+    font-size: 12px;
+    color: #8A6E55;
+}
+
+.breadcrumb a {
+    color: #8A6E55;
+}
+
+.page-pad {
+    padding: 26px 4%;
+}
+
+.page-head-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    margin-top: 36px;
+}
+
+.page-head-row h2 {
+    font-size: 64px;
+    line-height: 1;
+}
+
+.page-head-row p {
+    flex: 0 0 380px;
+    color: #4A3628;
+}
+
+.chips {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-top: 34px;
+}
+
+.chips button {
+    padding: 11px 22px;
+    margin: 0 10px 10px 0;
+    background-color: transparent;
+    border: 1px solid #CDBBA5;
+    font-size: 12px;
+    color: #2B211B;
+}
+
+.chips .active {
+    background-color: #2B211B;
+    border-color: #2B211B;
+    color: #F6F1EA;
+}
+
+.collection-content {
+    display: flex;
+    flex-direction: row;
+    padding: 30px 4% 100px 4%;
+    border-top: 1px solid #E2D6C7;
+    margin-top: 20px;
+}
+
+aside {
+    flex: 0 0 220px;
+    margin-right: 40px;
+}
+
+aside h3 {
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+aside select {
+    width: 100%;
+    padding: 10px 0;
+    margin-bottom: 34px;
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid #2B211B;
+    font-size: 14px;
+    color: #2B211B;
+}
+
+aside ul {
+    list-style: none;
+    margin-bottom: 34px;
+}
+
+aside li {
+    padding: 8px 0;
+    font-size: 14px;
+    border-bottom: 1px solid #E2D6C7;
+}
+
+aside p {
+    font-size: 14px;
+}
+
+.products-area {
+    flex: 1;
+}
+
+.count {
+    font-size: 12px;
+    color: #6B4F3A;
+    margin-bottom: 20px;
+}
+
+.empty {
+    padding: 40px 0;
+    color: #6B4F3A;
+}
