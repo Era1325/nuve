@@ -1223,3 +1223,119 @@ footer li {
         margin-bottom: 24px;
     }
 }
+@media screen and (max-width: 600px) {
+    header {
+        padding: 16px 5%;
+    }
+
+    .btn-menu {
+        display: block;
+        margin-right: 16px;
+    }
+
+    .logo {
+        order: 2;
+        font-size: 32px;
+    }
+
+    .header-links {
+        order: 3;
+    }
+
+    .header-links a {
+        margin-left: 12px;
+        font-size: 11px;
+    }
+
+    .header-links a:nth-child(2) {
+        display: none;
+    }
+
+    nav {
+        flex: 0 0 100%;
+        order: 4;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        padding-top: 14px;
+    }
+
+    nav ul.open {
+        display: flex;
+    }
+
+    nav li {
+        padding: 12px 0;
+        border-bottom: 1px solid #E2D6C7;
+    }
+
+    .section {
+        padding: 60px 5%;
+    }
+
+    .section-head h2,
+    .newsletter h2 {
+        font-size: 34px;
+    }
+
+    .slider-text {
+        padding: 40px 5%;
+    }
+
+    .slider-text h2,
+    .page-head-row h2 {
+        font-size: 42px;
+    }
+
+    .intro {
+        padding: 70px 6%;
+    }
+
+    .intro-text {
+        font-size: 24px;
+    }
+
+    .categories {
+        flex-direction: column;
+    }
+
+    .editorial-text h2 {
+        font-size: 40px;
+    }
+
+    .services div {
+        flex: 0 0 100%;
+    }
+
+    .page-head-row p {
+        flex: 0 0 100%;
+        margin-top: 14px;
+    }
+
+    .details h2 {
+        font-size: 36px;
+    }
+
+    #newsletterForm {
+        width: 100%;
+    }
+
+    .newsletter-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #newsletterEmail {
+        margin: 0 0 14px 0;
+    }
+
+    .footer-columns div {
+        flex: 0 0 50%;
+    }
+
+    .footer-columns .footer-brand {
+        flex: 0 0 100%;
+    }
+}
