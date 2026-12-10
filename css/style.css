@@ -1040,3 +1040,121 @@ footer li {
         flex: 0 0 100%;
     }
 }
+
+.newsletter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 90px 8%;
+    background-color: #2B211B;
+    color: #EDE3D6;
+    text-align: center;
+}
+
+.newsletter .small-title {
+    color: #B9A58E;
+}
+
+.newsletter h2 {
+    font-size: 48px;
+    color: #F6F1EA;
+    margin-bottom: 12px;
+}
+
+.newsletter p {
+    color: #CDBBA5;
+}
+
+#newsletterForm {
+    display: flex;
+    flex-direction: column;
+    width: 540px;
+    margin-top: 30px;
+    text-align: left;
+}
+
+#newsletterForm label {
+    font-size: 11px;
+    color: #B9A58E;
+}
+
+.newsletter-row {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+}
+
+#newsletterEmail {
+    flex: 1;
+    padding: 12px 0;
+    margin-right: 14px;
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid #B9A58E;
+    font-size: 15px;
+    color: #F6F1EA;
+}
+
+#newsletterMessage {
+    min-height: 24px;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+footer {
+    padding: 70px 4% 30px 4%;
+    background-color: #EFE7DC;
+}
+
+.footer-columns {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-columns div {
+    flex: 1;
+    margin-bottom: 30px;
+}
+
+.footer-columns .footer-brand {
+    flex: 2;
+}
+
+.footer-brand .footer-logo {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.footer-brand p {
+    font-size: 14px;
+    color: #6B4F3A;
+}
+
+footer h4 {
+    font-size: 12px;
+    margin-bottom: 16px;
+}
+
+footer ul {
+    list-style: none;
+}
+
+footer li {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.footer-bottom {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding-top: 24px;
+    margin-top: 30px;
+    border-top: 1px solid #D9C9B5;
+    font-size: 12px;
+    color: #6B4F3A;
+}
