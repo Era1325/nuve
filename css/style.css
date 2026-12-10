@@ -504,3 +504,539 @@ aside p {
     padding: 40px 0;
     color: #6B4F3A;
 }
+
+
+.product-page {
+    display: flex;
+    flex-direction: row;
+    padding: 0 4% 90px 4%;
+}
+
+.gallery {
+    flex: 0 0 55%;
+    margin-right: 5%;
+}
+
+.thumbs {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 12px;
+}
+
+.thumbs img {
+    width: 23.5%;
+}
+
+.thumb-active {
+    outline: 1px solid #2B211B;
+}
+
+.details {
+    flex: 1;
+}
+
+.details h2 {
+    font-size: 48px;
+    line-height: 1.05;
+    margin-bottom: 14px;
+}
+
+.detail-price {
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.ref {
+    font-size: 12px;
+    color: #6B4F3A;
+    margin-bottom: 24px;
+}
+
+.option {
+    padding: 22px 0;
+    border-top: 1px solid #E2D6C7;
+}
+
+.option-title {
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.option-title span {
+    color: #6B4F3A;
+}
+
+.option-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.swatches {
+    display: flex;
+    flex-direction: row;
+}
+
+.swatch,
+.swatch-active {
+    display: flex;
+    width: 44px;
+    height: 44px;
+    padding: 4px;
+    margin-right: 10px;
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 50%;
+}
+
+.swatch-active {
+    border-color: #2B211B;
+}
+
+.swatches span {
+    flex: 1;
+    border-radius: 50%;
+}
+
+.camel {
+    background-color: #B08D6A;
+}
+
+.chocolate {
+    background-color: #5A4231;
+}
+
+.charcoal {
+    background-color: #3E3A33;
+}
+
+.sizes {
+    display: flex;
+    flex-direction: row;
+}
+
+.size,
+.size-active,
+.size-sold {
+    flex: 1;
+    height: 48px;
+    margin-right: 8px;
+    background-color: transparent;
+    border: 1px solid #CDBBA5;
+    font-size: 13px;
+    color: #2B211B;
+}
+
+.size-active {
+    background-color: #2B211B;
+    border-color: #2B211B;
+    color: #F6F1EA;
+}
+
+.size-sold {
+    background-color: #EFE7DC;
+    color: #8A7A6A;
+    text-decoration: line-through;
+}
+
+.size-message {
+    font-size: 13px;
+    color: #6B4F3A;
+    margin-top: 12px;
+}
+
+.buy-row {
+    display: flex;
+    flex-direction: row;
+    margin-top: 10px;
+}
+
+.quantity {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-right: 10px;
+    border: 1px solid #CDBBA5;
+}
+
+.quantity button {
+    width: 44px;
+    height: 50px;
+    background-color: transparent;
+    border: none;
+    font-size: 18px;
+    color: #2B211B;
+}
+
+.quantity span {
+    width: 30px;
+    text-align: center;
+}
+
+.bag-message {
+    min-height: 24px;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.delivery {
+    padding: 18px 20px;
+    margin: 10px 0 24px 0;
+    background-color: #EFE7DC;
+    font-size: 13px;
+    color: #4A3628;
+}
+
+.accordion {
+    border-top: 1px solid #E2D6C7;
+}
+
+.accordion:last-child {
+    border-bottom: 1px solid #E2D6C7;
+}
+
+.accordion-title {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    padding: 20px 0;
+    background-color: transparent;
+    border: none;
+    font-size: 12px;
+    color: #2B211B;
+}
+
+.accordion-text {
+    padding-bottom: 20px;
+    font-size: 14px;
+    color: #4A3628;
+}
+
+.hidden {
+    display: none;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+th, td {
+    padding: 14px 10px;
+    text-align: left;
+    border-bottom: 1px solid #E2D6C7;
+}
+
+th {
+    font-size: 11px;
+    font-weight: 400;
+    background-color: #E8DDD0;
+}
+
+.look {
+    background-color: #EFE7DC;
+}
+
+
+.newsletter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 90px 8%;
+    background-color: #2B211B;
+    color: #EDE3D6;
+    text-align: center;
+}
+
+.newsletter .small-title {
+    color: #B9A58E;
+}
+
+.newsletter h2 {
+    font-size: 48px;
+    color: #F6F1EA;
+    margin-bottom: 12px;
+}
+
+.newsletter p {
+    color: #CDBBA5;
+}
+
+#newsletterForm {
+    display: flex;
+    flex-direction: column;
+    width: 540px;
+    margin-top: 30px;
+    text-align: left;
+}
+
+#newsletterForm label {
+    font-size: 11px;
+    color: #B9A58E;
+}
+
+.newsletter-row {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+}
+
+#newsletterEmail {
+    flex: 1;
+    padding: 12px 0;
+    margin-right: 14px;
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid #B9A58E;
+    font-size: 15px;
+    color: #F6F1EA;
+}
+
+#newsletterMessage {
+    min-height: 24px;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+footer {
+    padding: 70px 4% 30px 4%;
+    background-color: #EFE7DC;
+}
+
+.footer-columns {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-columns div {
+    flex: 1;
+    margin-bottom: 30px;
+}
+
+.footer-columns .footer-brand {
+    flex: 2;
+}
+
+.footer-brand .footer-logo {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.footer-brand p {
+    font-size: 14px;
+    color: #6B4F3A;
+}
+
+footer h4 {
+    font-size: 12px;
+    margin-bottom: 16px;
+}
+
+footer ul {
+    list-style: none;
+}
+
+footer li {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.footer-bottom {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding-top: 24px;
+    margin-top: 30px;
+    border-top: 1px solid #D9C9B5;
+    font-size: 12px;
+    color: #6B4F3A;
+}
+
+@media screen and (max-width: 992px) {
+    nav li {
+        margin-right: 18px;
+    }
+
+    .header-links a {
+        margin-left: 16px;
+    }
+
+    .logo {
+        font-size: 38px;
+    }
+
+    #slider {
+        flex-direction: column-reverse;
+    }
+
+    .slider-text h2 {
+        font-size: 54px;
+    }
+
+    .product {
+        flex: 0 0 48%;
+        margin-right: 4%;
+    }
+
+    .product:nth-child(4n) {
+        margin-right: 4%;
+    }
+
+    .product:nth-child(2n) {
+        margin-right: 0;
+    }
+
+    .collection-content {
+        flex-direction: column;
+    }
+
+    aside {
+        flex: 0 0 auto;
+        margin: 0 0 30px 0;
+    }
+
+    .product-page {
+        flex-direction: column;
+    }
+
+    .gallery {
+        margin: 0 0 40px 0;
+    }
+
+    .editorial {
+        flex-direction: column;
+    }
+
+    .editorial img {
+        width: 100%;
+    }
+
+    .services div {
+        flex: 0 0 48%;
+        margin-bottom: 24px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    header {
+        padding: 16px 5%;
+    }
+
+    .btn-menu {
+        display: block;
+        margin-right: 16px;
+    }
+
+    .logo {
+        order: 2;
+        font-size: 32px;
+    }
+
+    .header-links {
+        order: 3;
+    }
+
+    .header-links a {
+        margin-left: 12px;
+        font-size: 11px;
+    }
+
+    .header-links a:nth-child(2) {
+        display: none;
+    }
+
+    nav {
+        flex: 0 0 100%;
+        order: 4;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        padding-top: 14px;
+    }
+
+    nav ul.open {
+        display: flex;
+    }
+
+    nav li {
+        padding: 12px 0;
+        border-bottom: 1px solid #E2D6C7;
+    }
+
+    .section {
+        padding: 60px 5%;
+    }
+
+    .section-head h2,
+    .newsletter h2 {
+        font-size: 34px;
+    }
+
+    .slider-text {
+        padding: 40px 5%;
+    }
+
+    .slider-text h2,
+    .page-head-row h2 {
+        font-size: 42px;
+    }
+
+    .intro {
+        padding: 70px 6%;
+    }
+
+    .intro-text {
+        font-size: 24px;
+    }
+
+    .categories {
+        flex-direction: column;
+    }
+
+    .editorial-text h2 {
+        font-size: 40px;
+    }
+
+    .services div {
+        flex: 0 0 100%;
+    }
+
+    .page-head-row p {
+        flex: 0 0 100%;
+        margin-top: 14px;
+    }
+
+    .details h2 {
+        font-size: 36px;
+    }
+
+    #newsletterForm {
+        width: 100%;
+    }
+
+    .newsletter-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #newsletterEmail {
+        margin: 0 0 14px 0;
+    }
+
+    .footer-columns div {
+        flex: 0 0 50%;
+    }
+
+    .footer-columns .footer-brand {
+        flex: 0 0 100%;
+    }
+}
