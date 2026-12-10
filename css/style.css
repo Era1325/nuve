@@ -240,3 +240,150 @@ nav a.active,
 .dot-active {
     background-color: #2B211B;
 }
+.intro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 110px 12%;
+    text-align: center;
+}
+
+.intro-text {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 36px;
+    line-height: 1.35;
+    margin-bottom: 30px;
+}
+
+.categories {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.category {
+    flex: 0 0 32%;
+}
+
+.category-info {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 18px 0;
+}
+
+.category-info h3 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 26px;
+}
+
+.editorial {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: #E8DDD0;
+}
+
+.editorial img {
+    width: 55%;
+}
+
+.editorial-text {
+    flex: 1;
+    padding: 60px 6%;
+}
+
+.editorial-text h2 {
+    font-size: 60px;
+    line-height: 1;
+    margin-bottom: 24px;
+}
+
+.editorial-text p {
+    color: #4A3628;
+    margin-bottom: 26px;
+}
+
+.stats {
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 34px;
+}
+
+.stats div {
+    display: flex;
+    flex-direction: column;
+    margin-right: 40px;
+}
+
+.stats strong {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 34px;
+    font-weight: 400;
+}
+
+.stats span {
+    font-size: 11px;
+    color: #6B4F3A;
+}
+
+.services {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 50px 4%;
+    border-top: 1px solid #E2D6C7;
+}
+
+.services div {
+    flex: 0 0 23%;
+}
+
+.services h4 {
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+
+.services p {
+    font-size: 14px;
+    color: #6B4F3A;
+}
+
+
+.product-row {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.product {
+    flex: 0 0 23.5%;
+    margin: 0 2% 44px 0;
+}
+
+.product:nth-child(4n) {
+    margin-right: 0;
+}
+
+.product-info {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 14px;
+}
+
+.product-info h3 {
+    font-size: 13px;
+}
+
+.price {
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.tag {
+    font-size: 11px;
+    color: #8A6E55;
+}
