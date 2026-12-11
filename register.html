@@ -28,3 +28,123 @@
             <a href="bag.html">BAG (<span id="bagCount">0</span>)</a>
         </div>
     </header>
+
+    <main class="register-page">
+        <div class="register-head">
+            <p class="small-title">MY NUVĒ</p>
+            <h2>Create an account</h2>
+        </div>
+
+        <div class="register-content">
+            <aside class="benefits">
+                <p class="small-title">AS A MEMBER</p>
+                <ol>
+                    <li>Early access to every new collection and the seasonal sale.</li>
+                    <li>10% off your second order, and a gift on your birthday.</li>
+                    <li>Order tracking, saved addresses and a wishlist.</li>
+                    <li>Free alterations at our Prishtina atelier.</li>
+                </ol>
+                <p>Already a member? <a href="login.html" class="link-line">Sign in</a></p>
+            </aside>
+
+            <form id="registerForm" action="#" method="post">
+                <h3>1 &middot; PERSONAL DETAILS</h3>
+                <div class="radio-row">
+                    <input type="radio" id="ms" name="title" value="ms">
+                    <label for="ms">Ms</label>
+                    <input type="radio" id="mr" name="title" value="mr">
+                    <label for="mr">Mr</label>
+                    <input type="radio" id="none" name="title" value="none">
+                    <label for="none">Prefer not to say</label>
+                </div>
+                <p class="error" id="titleError"></p>
+
+                <div class="two-fields">
+                    <div class="field">
+                        <label for="firstName">FIRST NAME *</label>
+                        <input type="text" id="firstName" name="firstName" maxlength="30">
+                        <p class="error" id="firstNameError"></p>
+                    </div>
+                    <div class="field">
+                        <label for="lastName">LAST NAME *</label>
+                        <input type="text" id="lastName" name="lastName" maxlength="30">
+                        <p class="error" id="lastNameError"></p>
+                    </div>
+                </div>
+
+                <h3>2 &middot; CONTACT</h3>
+                <div class="field">
+                    <label for="email">EMAIL *</label>
+                    <input type="email" id="email" name="email">
+                    <p class="error" id="emailError"></p>
+                </div>
+                <div class="two-fields">
+                    <div class="field">
+                        <label for="phone">PHONE * (e.g. 044123456)</label>
+                        <input type="text" id="phone" name="phone" maxlength="15">
+                        <p class="error" id="phoneError"></p>
+                    </div>
+                    <div class="field">
+                        <label for="city">CITY *</label>
+                        <select id="city" name="city">
+                            <option value="">-- Choose --</option>
+                            <option value="prishtina">Prishtina</option>
+                            <option value="prizren">Prizren</option>
+                            <option value="peja">Peja</option>
+                            <option value="gjakova">Gjakova</option>
+                            <option value="ferizaj">Ferizaj</option>
+                            <option value="gjilan">Gjilan</option>
+                        </select>
+                        <p class="error" id="cityError"></p>
+                    </div>
+                </div>
+
+                <h3>3 &middot; PASSWORD</h3>
+                <div class="two-fields">
+                    <div class="field">
+                        <label for="password">PASSWORD *</label>
+                        <div class="password-row">
+                            <input type="password" id="password" name="password">
+                            <button type="button" id="btnShow" class="btn-show">SHOW</button>
+                        </div>
+                        <div class="strength">
+                            <div id="strengthBar"></div>
+                        </div>
+                        <p id="strengthText" class="strength-text">At least 8 characters with a number</p>
+                        <p class="error" id="passwordError"></p>
+                    </div>
+                    <div class="field">
+                        <label for="confirm">CONFIRM PASSWORD *</label>
+                        <div class="password-row">
+                            <input type="password" id="confirm" name="confirm">
+                            <button type="button" id="btnShowConfirm" class="btn-show">SHOW</button>
+                        </div>
+                        <p class="error" id="confirmError"></p>
+                    </div>
+                </div>
+
+                <h3>4 &middot; PREFERENCES</h3>
+                <p class="label">I SHOP FOR</p>
+                <div class="radio-row">
+                    <input type="checkbox" id="women" name="shopFor" value="women">
+                    <label for="women">Women</label>
+                    <input type="checkbox" id="men" name="shopFor" value="men">
+                    <label for="men">Men</label>
+                    <input type="checkbox" id="accessories" name="shopFor" value="accessories">
+                    <label for="accessories">Accessories</label>
+                </div>
+
+                <div class="check">
+                    <input type="checkbox" id="letter" name="letter">
+                    <label for="letter">Send me the NUVĒ letter with new collections and offers</label>
+                </div>
+                <div class="check">
+                    <input type="checkbox" id="terms" name="terms">
+                    <label for="terms">I accept the terms and privacy policy *</label>
+                </div>
+                <p class="error" id="termsError"></p>
+
+                <input type="submit" value="CREATE ACCOUNT" id="btnCreate" class="btn">
+            </form>
+        </div>
+    </main>
