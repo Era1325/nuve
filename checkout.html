@@ -98,4 +98,72 @@
                         </select>
                     </div>
                 </div>
-                
+
+                      <h3>3 &middot; DELIVERY</h3>
+                <div class="options">
+                    <div class="option-card">
+                        <input type="radio" id="standard" name="delivery" value="standard" checked>
+                        <label for="standard"><strong>Standard &middot; Free</strong><br>2&ndash;3 working days</label>
+                    </div>
+                    <div class="option-card">
+                        <input type="radio" id="express" name="delivery" value="express">
+                        <label for="express"><strong>Express &middot; €12</strong><br>Next working day</label>
+                    </div>
+                    <div class="option-card">
+                        <input type="radio" id="store" name="delivery" value="store">
+                        <label for="store"><strong>Collect in store &middot; Free</strong><br>Prishtina, from tomorrow</label>
+                    </div>
+                </div>
+
+                <h3>4 &middot; PAYMENT</h3>
+                <div class="options">
+                    <div class="option-card">
+                        <input type="radio" id="card" name="payment" value="card" checked>
+                        <label for="card"><strong>Card</strong><br>Visa, Mastercard</label>
+                    </div>
+                    <div class="option-card">
+                        <input type="radio" id="paypal" name="payment" value="paypal">
+                        <label for="paypal"><strong>PayPal</strong><br>Pay with your account</label>
+                    </div>
+                    <div class="option-card">
+                        <input type="radio" id="cash" name="payment" value="cash">
+                        <label for="cash"><strong>Cash on delivery</strong><br>Pay the courier</label>
+                    </div>
+                </div>
+
+                <div class="card-fields" id="cardFields">
+                    <div class="field">
+                        <label for="cardNumber">CARD NUMBER</label>
+                        <input type="text" id="cardNumber" name="cardNumber" maxlength="19">
+                        <p class="error" id="cardNumberError"></p>
+                    </div>
+                    <div class="three-fields">
+                        <div class="field">
+                            <label for="expiry">EXPIRY (MM/YY)</label>
+                            <input type="text" id="expiry" name="expiry" maxlength="5">
+                            <p class="error" id="expiryError"></p>
+                        </div>
+                        <div class="field">
+                            <label for="cvc">CVC</label>
+                            <input type="password" id="cvc" name="cvc" maxlength="3">
+                            <p class="error" id="cvcError"></p>
+                        </div>
+                        <div class="field">
+                            <label for="cardName">NAME ON CARD</label>
+                            <input type="text" id="cardName" name="cardName">
+                            <p class="error" id="cardNameError"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="check">
+                    <input type="checkbox" id="terms" name="terms">
+                    <label for="terms">I accept the terms of sale *</label>
+                </div>
+                <p class="error" id="termsError"></p>
+
+                <div class="checkout-buttons">
+                    <a href="bag.html" class="link-line">&larr; BACK TO BAG</a>
+                    <input type="submit" value="PLACE ORDER · €723" id="btnOrder" class="btn">
+                </div>
+            </form>          
