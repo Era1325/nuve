@@ -100,4 +100,85 @@
 
                 <p class="empty-bag hidden" id="emptyBag">Your bag is empty. <a href="collection.html" class="link-line">Discover the collection</a></p>
             </section>
+            <aside class="summary">
+                <h3>ORDER SUMMARY</h3>
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="subtotal">€723</span>
+                </div>
+                <div class="summary-row">
+                    <span>Shipping</span>
+                    <span id="shipping">Free</span>
+                </div>
+                <div class="summary-row hidden" id="discountRow">
+                    <span>Promo NUVE20</span>
+                    <span>&minus;€20</span>
+                </div>
+
+                <div class="promo">
+                    <div class="field">
+                        <label for="promoCode">PROMO CODE</label>
+                        <input type="text" id="promoCode" name="promoCode">
+                    </div>
+                    <button id="btnPromo" class="btn btn-outline">APPLY</button>
+                </div>
+                <p id="promoMessage" class="promo-message"></p>
+
+                <div class="summary-total">
+                    <span>TOTAL</span>
+                    <strong id="total">€723</strong>
+                </div>
+                <p class="vat">VAT included</p>
+
+                <a href="checkout.html" class="btn" id="btnCheckout">PROCEED TO CHECKOUT</a>
+
+                <div class="pay-methods">
+                    <span>VISA</span>
+                    <span>MASTERCARD</span>
+                    <span>PAYPAL</span>
+                    <span>CASH ON DELIVERY</span>
+                </div>
+                <ul class="summary-notes">
+                    <li>Delivery in 2&ndash;3 working days</li>
+                    <li>Free returns within 30 days</li>
+                </ul>
+            </aside>
+        </div>
+
+        <section class="section">
+            <div class="section-head">
+                <h2>You may also like</h2>
+            </div>
+            <div class="product-row">
+                <article class="product">
+                    <a href="product.html"><img src="images/product11.jpg" alt="Suede ankle boots"></a>
+                    <div class="product-info">
+                        <h3>Suede ankle boots</h3>
+                        <p class="price">€219</p>
+                    </div>
+                </article>
+                <article class="product">
+                    <a href="product.html"><img src="images/product12.jpg" alt="Wool-blend scarf"></a>
+                    <div class="product-info">
+                        <h3>Wool-blend scarf</h3>
+                        <p class="price">€79</p>
+                    </div>
+                </article>
+                <article class="product">
+                    <a href="product.html"><img src="images/product10.jpg" alt="Wool fedora"></a>
+                    <div class="product-info">
+                        <h3>Wool fedora</h3>
+                        <p class="price">€89</p>
+                    </div>
+                </article>
+                <article class="product">
+                    <a href="product.html"><img src="images/product7.jpg" alt="Cashmere roll-neck"></a>
+                    <div class="product-info">
+                        <h3>Cashmere roll-neck</h3>
+                        <p class="price">€199</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
 
