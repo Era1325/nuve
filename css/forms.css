@@ -240,3 +240,43 @@ login-page {
     align-self: flex-start;
     padding: 18px 60px;
 }
+
+@media screen and (max-width: 992px) {
+    .login-page {
+        flex-direction: column;
+    }
+
+    .register-content {
+        flex-direction: column;
+    }
+
+    .benefits {
+        flex: 0 0 auto;
+        margin: 0 0 40px 0;
+    }
+}
+
+
+@media screen and (max-width: 600px) {
+    .login-form,
+    .register-page {
+        padding: 50px 5%;
+    }
+
+    .login-form h2,
+    .register-head h2 {
+        font-size: 42px;
+    }
+
+    .two-fields {
+        flex-direction: column;
+    }
+
+    .two-fields .field:first-child {
+        margin-right: 0;
+    }
+
+    #registerForm .btn {
+        align-self: stretch;
+    }
+}
