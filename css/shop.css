@@ -107,3 +107,119 @@
     padding: 50px 0;
     font-size: 16px;
 }
+
+.summary {
+    display: flex;
+    flex-direction: column;
+    flex: 0 0 290px;
+    padding: 32px;
+    background-color: #EFE7DC;
+}
+
+.summary h3 {
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.summary-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 8px 0;
+    font-size: 14px;
+}
+
+.promo {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+}
+
+.promo .field {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    margin-right: 12px;
+}
+
+.promo .btn {
+    padding: 12px 18px;
+}
+
+.promo label {
+    font-size: 11px;
+    color: #6B4F3A;
+}
+
+.promo input {
+    padding: 10px 0;
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid #2B211B;
+    font-size: 14px;
+    color: #2B211B;
+}
+
+.summary .hidden {
+    display: none;
+}
+
+.promo-message {
+    min-height: 20px;
+    margin-top: 6px;
+    font-size: 12px;
+}
+
+.summary-total {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: baseline;
+    padding-top: 16px;
+    margin-top: 10px;
+    border-top: 1px solid #CDBBA5;
+}
+
+.summary-total span {
+    font-size: 13px;
+}
+
+.summary-total strong {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 34px;
+    font-weight: 400;
+}
+
+.vat {
+    margin-bottom: 20px;
+    font-size: 12px;
+    color: #6B4F3A;
+}
+
+.pay-methods {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.pay-methods span {
+    padding: 6px 10px;
+    margin: 0 8px 8px 0;
+    border: 1px solid #CDBBA5;
+    font-size: 10px;
+    color: #4A3628;
+}
+
+.summary-notes {
+    list-style: none;
+    padding-top: 14px;
+    margin-top: 10px;
+    border-top: 1px solid #CDBBA5;
+    font-size: 13px;
+    color: #4A3628;
+}
+
+.summary-notes li {
+    padding: 4px 0;
+}
