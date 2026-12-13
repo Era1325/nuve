@@ -479,3 +479,104 @@
 .confirm-buttons .btn {
     margin: 0 7px;
 }
+@media screen and (max-width: 992px) {
+    .shop-content {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .bag-items,
+    #checkoutForm {
+        margin: 0 0 40px 0;
+    }
+
+    .summary {
+        flex: 0 0 auto;
+    }
+
+    .confirm-head,
+    .confirm-info,
+    .confirm-details {
+        width: 100%;
+    }
+}
+
+
+@media screen and (max-width: 600px) {
+    .shop-page {
+        padding: 36px 5% 60px 5%;
+    }
+
+    .shop-head h2,
+    #checkoutForm h2,
+    .confirm-head h2 {
+        font-size: 40px;
+    }
+
+    .bag-item img {
+        width: 100px;
+        margin-right: 16px;
+    }
+
+    .bag-item-top {
+        flex-direction: column;
+    }
+
+    .bag-item-top h3 {
+        font-size: 20px;
+    }
+
+    .steps {
+        flex-wrap: wrap;
+    }
+
+    .step-line {
+        display: none;
+    }
+
+    .step,
+    .step-done,
+    .step-now {
+        margin: 0 16px 10px 0;
+    }
+
+    .three-fields,
+    .options,
+    .confirm-info,
+    .confirm-details,
+    .confirm-buttons {
+        flex-direction: column;
+    }
+
+    .three-fields .field,
+    .option-card {
+        margin-right: 0;
+    }
+
+    .option-card {
+        margin-bottom: 10px;
+    }
+
+    .checkout-buttons {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .checkout-buttons .link-line {
+        align-self: center;
+        margin-top: 20px;
+    }
+
+    .confirm-info div {
+        border-right: none;
+        border-bottom: 1px solid #E2D6C7;
+    }
+
+    .confirm-details article:first-child {
+        margin: 0 0 30px 0;
+    }
+
+    .confirm-buttons .btn {
+        margin: 0 0 12px 0;
+    }
+}
