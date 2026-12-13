@@ -1,0 +1,41 @@
+.shop-page {
+    padding: 50px 4% 100px 4%;
+}
+
+.shop-page .section {
+    padding: 100px 0 0 0;
+}
+
+.shop-head {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+}
+
+.shop-head h2,
+#checkoutForm h2 {
+    font-size: 60px;
+    line-height: 1;
+}
+
+.shop-head h2 span {
+    font-size: 26px;
+    color: #8A6E55;
+}
+
+.notice {
+    padding: 14px 20px;
+    margin-bottom: 20px;
+    background-color: #EFE7DC;
+    font-size: 13px;
+    color: #4A3628;
+}
+
+.shop-content {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+}
