@@ -223,3 +223,146 @@
 .summary-notes li {
     padding: 4px 0;
 }
+.steps {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 50px;
+    font-size: 12px;
+}
+
+.steps span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 28px;
+    height: 28px;
+    margin-right: 10px;
+    border: 1px solid #CDBBA5;
+    border-radius: 50%;
+}
+
+.step,
+.step-done,
+.step-now {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.step {
+    color: #8A7A6A;
+}
+
+.step-done span {
+    background-color: #2B211B;
+    border-color: #2B211B;
+    color: #F6F1EA;
+}
+
+.step-now span {
+    border-color: #2B211B;
+}
+
+.step-line {
+    flex: 0 1 70px;
+    height: 1px;
+    margin: 0 14px;
+    background-color: #CDBBA5;
+}
+
+#checkoutForm {
+    flex: 1;
+    margin-right: 60px;
+}
+
+#checkoutForm h3 {
+    font-size: 12px;
+    margin-top: 40px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #E2D6C7;
+}
+
+.three-fields {
+    display: flex;
+    flex-direction: row;
+}
+
+.three-fields .field {
+    flex: 1;
+    margin-right: 24px;
+}
+
+.three-fields .field:last-child {
+    margin-right: 0;
+}
+
+.options {
+    display: flex;
+    flex-direction: row;
+    margin-top: 20px;
+}
+
+.option-card {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    flex: 1;
+    padding: 18px;
+    margin-right: 12px;
+    border: 1px solid #CDBBA5;
+}
+
+.option-card:last-child {
+    margin-right: 0;
+}
+
+.option-card label {
+    margin-left: 10px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #4A3628;
+}
+
+.option-card strong {
+    font-weight: 400;
+    color: #2B211B;
+}
+
+.card-fields {
+    padding: 6px 26px 20px 26px;
+    margin-top: 18px;
+    background-color: #FBF8F3;
+    border: 1px solid #E2D6C7;
+}
+
+.checkout-buttons {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.mini-item {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 14px;
+    font-size: 14px;
+}
+
+.mini-item img {
+    width: 60px;
+    margin-right: 14px;
+}
+
+.mini-item p:nth-child(2) {
+    flex: 1;
+    line-height: 1.4;
+}
+
+.mini-item span {
+    font-size: 12px;
+    color: #6B4F3A;
+}
